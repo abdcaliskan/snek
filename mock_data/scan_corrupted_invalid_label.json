@@ -1,0 +1,24 @@
+{
+    "patient_id": "PAT-007",
+    "study_instance_uid": "1.2.826.0.1.3680043.8.498.12345.7",
+    "scan_type": "MRI",
+    "image_dimensions": {
+        "width": 512,
+        "height": 512,
+        "slices": 1
+    },
+    "annotations": [
+        {
+            "annotation_id": "ann_008",
+            "label": "alien_growth",
+            "bbox": [
+                120,
+                120,
+                40,
+                40
+            ],
+            "confidence": 0.8,
+            "annotator_id": "doc_04"
+        }
+    ]
+}
